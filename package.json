@@ -1,0 +1,32 @@
+{
+  "name": "the-last-phone-call",
+  "version": "1.0.0",
+  "description": "THE LAST PHONE CALL — 60-second vertical 3D animated psychological suspense-thriller short film built with Three.js, React Three Fiber, Remotion, Manim, and FFmpeg",
+  "private": true,
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "render:preview": "bash scripts/render-preview.sh",
+    "render:film": "bash scripts/render-film.sh",
+    "render:effects": "bash scripts/render-effects.sh",
+    "generate:audio": "bash scripts/generate-audio.sh",
+    "encode:final": "bash scripts/encode-final.sh",
+    "validate": "bash scripts/validate-output.sh",
+    "build:all": "npm run generate:audio && npm run render:effects && npm run render:film && npm run encode:final && npm run validate"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.242",
+    "@remotion/media-utils": "4.0.242",
+    "@remotion/three": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2"
+  }
+}
