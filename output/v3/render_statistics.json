@@ -1,0 +1,2477 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-06T21:19:25.863Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 116,
+      "browserLoadMs": 605,
+      "totalMs": 4414,
+      "perSceneAvgSeconds": {
+        "2": 4.23
+      },
+      "peakRssMb": 159,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:19:58.235Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 101,
+      "browserLoadMs": 740,
+      "totalMs": 4723,
+      "perSceneAvgSeconds": {
+        "1": 4.72
+      },
+      "peakRssMb": 159,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:21:23.104Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 106,
+      "browserLoadMs": 745,
+      "totalMs": 5458,
+      "perSceneAvgSeconds": {
+        "1": 5.46
+      },
+      "peakRssMb": 158,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:22:16.030Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 106,
+      "browserLoadMs": 693,
+      "totalMs": 4647,
+      "perSceneAvgSeconds": {
+        "1": 4.64
+      },
+      "peakRssMb": 148,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:22:46.757Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 128,
+      "browserLoadMs": 711,
+      "totalMs": 4715,
+      "perSceneAvgSeconds": {
+        "1": 4.71
+      },
+      "peakRssMb": 147,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:22:53.239Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 108,
+      "browserLoadMs": 692,
+      "totalMs": 4995,
+      "perSceneAvgSeconds": {
+        "1": 4.99
+      },
+      "peakRssMb": 150,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:23:16.896Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 98,
+      "browserLoadMs": 630,
+      "totalMs": 4651,
+      "perSceneAvgSeconds": {
+        "1": 4.65
+      },
+      "peakRssMb": 152,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:23:39.885Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 111,
+      "browserLoadMs": 690,
+      "totalMs": 4658,
+      "perSceneAvgSeconds": {
+        "1": 4.66
+      },
+      "peakRssMb": 126,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:23:55.848Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 129,
+      "browserLoadMs": 669,
+      "totalMs": 4699,
+      "perSceneAvgSeconds": {
+        "1": 4.7
+      },
+      "peakRssMb": 155,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:24:29.643Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 126,
+      "browserLoadMs": 728,
+      "totalMs": 4721,
+      "perSceneAvgSeconds": {
+        "1": 4.72
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:24:35.469Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 95,
+      "browserLoadMs": 644,
+      "totalMs": 4345,
+      "perSceneAvgSeconds": {
+        "1": 4.34
+      },
+      "peakRssMb": 150,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:25:00.767Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 109,
+      "browserLoadMs": 585,
+      "totalMs": 4570,
+      "perSceneAvgSeconds": {
+        "1": 4.57
+      },
+      "peakRssMb": 129,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:25:07.157Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 101,
+      "browserLoadMs": 675,
+      "totalMs": 4814,
+      "perSceneAvgSeconds": {
+        "1": 4.81
+      },
+      "peakRssMb": 147,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:26:39.557Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 106,
+      "browserLoadMs": 715,
+      "totalMs": 4189,
+      "perSceneAvgSeconds": {
+        "1": 4.19
+      },
+      "peakRssMb": 131,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:27:06.433Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 117,
+      "browserLoadMs": 616,
+      "totalMs": 4327,
+      "perSceneAvgSeconds": {
+        "1": 4.32
+      },
+      "peakRssMb": 151,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:27:26.147Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 99,
+      "browserLoadMs": 723,
+      "totalMs": 4355,
+      "perSceneAvgSeconds": {
+        "1": 4.35
+      },
+      "peakRssMb": 155,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:27:36.291Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 103,
+      "browserLoadMs": 617,
+      "totalMs": 4543,
+      "perSceneAvgSeconds": {
+        "1": 4.54
+      },
+      "peakRssMb": 138,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:27:52.674Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 99,
+      "browserLoadMs": 731,
+      "totalMs": 4881,
+      "perSceneAvgSeconds": {
+        "1": 4.87
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:27:58.656Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 136,
+      "browserLoadMs": 717,
+      "totalMs": 4387,
+      "perSceneAvgSeconds": {
+        "1": 4.38
+      },
+      "peakRssMb": 152,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:28:04.731Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 104,
+      "browserLoadMs": 726,
+      "totalMs": 4507,
+      "perSceneAvgSeconds": {
+        "1": 4.5
+      },
+      "peakRssMb": 127,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:28:33.193Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 127,
+      "browserLoadMs": 774,
+      "totalMs": 5086,
+      "perSceneAvgSeconds": {
+        "1": 5.08
+      },
+      "peakRssMb": 153,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:29:01.423Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 111,
+      "browserLoadMs": 698,
+      "totalMs": 3465,
+      "perSceneAvgSeconds": {
+        "1": 3.46
+      },
+      "peakRssMb": 115,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:29:38.669Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 123,
+      "browserLoadMs": 741,
+      "totalMs": 3843,
+      "perSceneAvgSeconds": {
+        "1": 3.84
+      },
+      "peakRssMb": 140,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:31:05.994Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 112,
+      "browserLoadMs": 714,
+      "totalMs": 4476,
+      "perSceneAvgSeconds": {
+        "1": 4.47
+      },
+      "peakRssMb": 148,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:31:46.224Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 116,
+      "browserLoadMs": 696,
+      "totalMs": 4122,
+      "perSceneAvgSeconds": {
+        "1": 4.12
+      },
+      "peakRssMb": 149,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:32:57.231Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 110,
+      "browserLoadMs": 626,
+      "totalMs": 4771,
+      "perSceneAvgSeconds": {
+        "1": 4.77
+      },
+      "peakRssMb": 131,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:33:18.830Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 108,
+      "browserLoadMs": 703,
+      "totalMs": 4786,
+      "perSceneAvgSeconds": {
+        "1": 4.78
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:33:41.898Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 103,
+      "browserLoadMs": 710,
+      "totalMs": 4804,
+      "perSceneAvgSeconds": {
+        "1": 4.8
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:34:02.303Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 102,
+      "browserLoadMs": 713,
+      "totalMs": 4825,
+      "perSceneAvgSeconds": {
+        "1": 4.82
+      },
+      "peakRssMb": 137,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:34:17.161Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 132,
+      "browserLoadMs": 598,
+      "totalMs": 4914,
+      "perSceneAvgSeconds": {
+        "1": 4.91
+      },
+      "peakRssMb": 125,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:34:30.550Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 107,
+      "browserLoadMs": 662,
+      "totalMs": 5041,
+      "perSceneAvgSeconds": {
+        "1": 5.04
+      },
+      "peakRssMb": 158,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:34:47.536Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 114,
+      "browserLoadMs": 698,
+      "totalMs": 4874,
+      "perSceneAvgSeconds": {
+        "1": 4.87
+      },
+      "peakRssMb": 119,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:35:06.559Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 117,
+      "browserLoadMs": 638,
+      "totalMs": 5145,
+      "perSceneAvgSeconds": {
+        "1": 5.14
+      },
+      "peakRssMb": 147,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:35:24.841Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 105,
+      "browserLoadMs": 744,
+      "totalMs": 4621,
+      "perSceneAvgSeconds": {
+        "1": 4.62
+      },
+      "peakRssMb": 152,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:35:38.183Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 100,
+      "browserLoadMs": 606,
+      "totalMs": 4800,
+      "perSceneAvgSeconds": {
+        "1": 4.8
+      },
+      "peakRssMb": 152,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:35:53.748Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 117,
+      "browserLoadMs": 651,
+      "totalMs": 5096,
+      "perSceneAvgSeconds": {
+        "1": 5.09
+      },
+      "peakRssMb": 142,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:36:11.475Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 118,
+      "browserLoadMs": 724,
+      "totalMs": 4937,
+      "perSceneAvgSeconds": {
+        "1": 4.93
+      },
+      "peakRssMb": 122,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:36:55.240Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 92,
+      "browserLoadMs": 627,
+      "totalMs": 5063,
+      "perSceneAvgSeconds": {
+        "1": 5.06
+      },
+      "peakRssMb": 153,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:37:13.176Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 118,
+      "browserLoadMs": 743,
+      "totalMs": 5140,
+      "perSceneAvgSeconds": {
+        "1": 5.14
+      },
+      "peakRssMb": 121,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:37:37.699Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 117,
+      "browserLoadMs": 683,
+      "totalMs": 5158,
+      "perSceneAvgSeconds": {
+        "1": 5.15
+      },
+      "peakRssMb": 147,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:37:44.504Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 118,
+      "browserLoadMs": 657,
+      "totalMs": 5301,
+      "perSceneAvgSeconds": {
+        "1": 5.29
+      },
+      "peakRssMb": 120,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:37:51.162Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 115,
+      "browserLoadMs": 748,
+      "totalMs": 5029,
+      "perSceneAvgSeconds": {
+        "1": 5.03
+      },
+      "peakRssMb": 117,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:41:14.855Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 150,
+      "rendered": 150,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 109,
+      "browserLoadMs": 636,
+      "totalMs": 184742,
+      "perSceneAvgSeconds": {
+        "1": 1.1,
+        "2": 1.26,
+        "3": 1.25,
+        "4": 1.26,
+        "5": 1.27,
+        "6": 1.23
+      },
+      "peakRssMb": 163,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:43:51.561Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 113,
+      "browserLoadMs": 628,
+      "totalMs": 3981,
+      "perSceneAvgSeconds": {
+        "1": 3.98
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:43:58.003Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 100,
+      "browserLoadMs": 572,
+      "totalMs": 5087,
+      "perSceneAvgSeconds": {
+        "2": 4.88
+      },
+      "peakRssMb": 166,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:05.050Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 99,
+      "browserLoadMs": 603,
+      "totalMs": 5597,
+      "perSceneAvgSeconds": {
+        "3": 5.41
+      },
+      "peakRssMb": 111,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:11.824Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 114,
+      "browserLoadMs": 728,
+      "totalMs": 5221,
+      "perSceneAvgSeconds": {
+        "4": 5.22
+      },
+      "peakRssMb": 159,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:18.017Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 97,
+      "browserLoadMs": 713,
+      "totalMs": 4635,
+      "perSceneAvgSeconds": {
+        "5": 4.63
+      },
+      "peakRssMb": 129,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:24.640Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 98,
+      "browserLoadMs": 608,
+      "totalMs": 5153,
+      "perSceneAvgSeconds": {
+        "6": 5.15
+      },
+      "peakRssMb": 153,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:30.840Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 102,
+      "browserLoadMs": 610,
+      "totalMs": 4793,
+      "perSceneAvgSeconds": {
+        "7": 4.79
+      },
+      "peakRssMb": 163,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:36.426Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 130,
+      "browserLoadMs": 640,
+      "totalMs": 4049,
+      "perSceneAvgSeconds": {
+        "8": 4.04
+      },
+      "peakRssMb": 125,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:42.238Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 103,
+      "browserLoadMs": 581,
+      "totalMs": 4428,
+      "perSceneAvgSeconds": {
+        "9": 4.19
+      },
+      "peakRssMb": 124,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:49.494Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 98,
+      "browserLoadMs": 766,
+      "totalMs": 5646,
+      "perSceneAvgSeconds": {
+        "10": 5.44
+      },
+      "peakRssMb": 133,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:44:56.678Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 114,
+      "browserLoadMs": 709,
+      "totalMs": 5667,
+      "perSceneAvgSeconds": {
+        "11": 5.44
+      },
+      "peakRssMb": 147,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:45:02.183Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 96,
+      "browserLoadMs": 738,
+      "totalMs": 3952,
+      "perSceneAvgSeconds": {
+        "12": 3.75
+      },
+      "peakRssMb": 120,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:45:42.366Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 106,
+      "browserLoadMs": 769,
+      "totalMs": 4129,
+      "perSceneAvgSeconds": {
+        "1": 4.13
+      },
+      "peakRssMb": 122,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:45:49.340Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 116,
+      "browserLoadMs": 713,
+      "totalMs": 5362,
+      "perSceneAvgSeconds": {
+        "2": 5.19
+      },
+      "peakRssMb": 159,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:45:55.445Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 99,
+      "browserLoadMs": 594,
+      "totalMs": 4713,
+      "perSceneAvgSeconds": {
+        "5": 4.71
+      },
+      "peakRssMb": 118,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:01.614Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 110,
+      "browserLoadMs": 661,
+      "totalMs": 4689,
+      "perSceneAvgSeconds": {
+        "6": 4.69
+      },
+      "peakRssMb": 135,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:07.977Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 103,
+      "browserLoadMs": 610,
+      "totalMs": 4900,
+      "perSceneAvgSeconds": {
+        "7": 4.9
+      },
+      "peakRssMb": 132,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:13.329Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 98,
+      "browserLoadMs": 596,
+      "totalMs": 3994,
+      "perSceneAvgSeconds": {
+        "8": 3.99
+      },
+      "peakRssMb": 134,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:19.290Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 119,
+      "browserLoadMs": 699,
+      "totalMs": 4396,
+      "perSceneAvgSeconds": {
+        "9": 4.19
+      },
+      "peakRssMb": 130,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:26.367Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 111,
+      "browserLoadMs": 717,
+      "totalMs": 5520,
+      "perSceneAvgSeconds": {
+        "10": 5.32
+      },
+      "peakRssMb": 137,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:33.314Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 142,
+      "browserLoadMs": 646,
+      "totalMs": 5406,
+      "perSceneAvgSeconds": {
+        "11": 5.17
+      },
+      "peakRssMb": 146,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:46:38.901Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 120,
+      "browserLoadMs": 715,
+      "totalMs": 3961,
+      "perSceneAvgSeconds": {
+        "12": 3.76
+      },
+      "peakRssMb": 123,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:49:20.664Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 141,
+      "browserLoadMs": 921,
+      "totalMs": 8300,
+      "perSceneAvgSeconds": {
+        "2": 8.29
+      },
+      "peakRssMb": 90,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:49:29.645Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 188,
+      "browserLoadMs": 923,
+      "totalMs": 6629,
+      "perSceneAvgSeconds": {
+        "8": 6.63
+      },
+      "peakRssMb": 144,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:49:38.913Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 208,
+      "browserLoadMs": 1103,
+      "totalMs": 6788,
+      "perSceneAvgSeconds": {
+        "9": 6.77
+      },
+      "peakRssMb": 118,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:08.016Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 161,
+      "browserLoadMs": 873,
+      "totalMs": 6589,
+      "perSceneAvgSeconds": {
+        "1": 6.58
+      },
+      "peakRssMb": 133,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:17.923Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 168,
+      "browserLoadMs": 959,
+      "totalMs": 7578,
+      "perSceneAvgSeconds": {
+        "2": 7.58
+      },
+      "peakRssMb": 105,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:24.882Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 96,
+      "browserLoadMs": 699,
+      "totalMs": 5428,
+      "perSceneAvgSeconds": {
+        "3": 5.42
+      },
+      "peakRssMb": 127,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:31.655Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 97,
+      "browserLoadMs": 714,
+      "totalMs": 5264,
+      "perSceneAvgSeconds": {
+        "4": 5.26
+      },
+      "peakRssMb": 142,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:37.790Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 99,
+      "browserLoadMs": 721,
+      "totalMs": 4570,
+      "perSceneAvgSeconds": {
+        "5": 4.57
+      },
+      "peakRssMb": 126,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:44.545Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 95,
+      "browserLoadMs": 693,
+      "totalMs": 5251,
+      "perSceneAvgSeconds": {
+        "6": 5.25
+      },
+      "peakRssMb": 122,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:50.729Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 110,
+      "browserLoadMs": 612,
+      "totalMs": 4722,
+      "perSceneAvgSeconds": {
+        "7": 4.72
+      },
+      "peakRssMb": 137,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:50:56.191Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 106,
+      "browserLoadMs": 634,
+      "totalMs": 3976,
+      "perSceneAvgSeconds": {
+        "8": 3.97
+      },
+      "peakRssMb": 128,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:51:02.108Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 96,
+      "browserLoadMs": 579,
+      "totalMs": 4496,
+      "perSceneAvgSeconds": {
+        "9": 4.28
+      },
+      "peakRssMb": 106,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:51:09.334Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 113,
+      "browserLoadMs": 676,
+      "totalMs": 5666,
+      "perSceneAvgSeconds": {
+        "10": 5.66
+      },
+      "peakRssMb": 149,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:51:16.501Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 106,
+      "browserLoadMs": 641,
+      "totalMs": 5755,
+      "perSceneAvgSeconds": {
+        "11": 5.75
+      },
+      "peakRssMb": 115,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:51:21.988Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 114,
+      "browserLoadMs": 711,
+      "totalMs": 3895,
+      "perSceneAvgSeconds": {
+        "12": 3.89
+      },
+      "peakRssMb": 133,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:51:59.205Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 124,
+      "browserLoadMs": 738,
+      "totalMs": 3951,
+      "perSceneAvgSeconds": {
+        "1": 3.95
+      },
+      "peakRssMb": 138,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:52:06.083Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 121,
+      "browserLoadMs": 670,
+      "totalMs": 5314,
+      "perSceneAvgSeconds": {
+        "2": 5.31
+      },
+      "peakRssMb": 155,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:52:12.869Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 121,
+      "browserLoadMs": 731,
+      "totalMs": 5141,
+      "perSceneAvgSeconds": {
+        "4": 5.14
+      },
+      "peakRssMb": 146,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:52:19.091Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 115,
+      "browserLoadMs": 635,
+      "totalMs": 4689,
+      "perSceneAvgSeconds": {
+        "8": 4.69
+      },
+      "peakRssMb": 126,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:52:25.625Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 125,
+      "browserLoadMs": 766,
+      "totalMs": 4796,
+      "perSceneAvgSeconds": {
+        "9": 4.79
+      },
+      "peakRssMb": 139,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:52:31.068Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 117,
+      "browserLoadMs": 712,
+      "totalMs": 3843,
+      "perSceneAvgSeconds": {
+        "12": 3.84
+      },
+      "peakRssMb": 112,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:53:20.936Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 100,
+      "browserLoadMs": 704,
+      "totalMs": 4199,
+      "perSceneAvgSeconds": {
+        "1": 4.2
+      },
+      "peakRssMb": 125,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:53:27.376Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 109,
+      "browserLoadMs": 617,
+      "totalMs": 4961,
+      "perSceneAvgSeconds": {
+        "3": 4.96
+      },
+      "peakRssMb": 120,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:53:33.663Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 112,
+      "browserLoadMs": 707,
+      "totalMs": 4674,
+      "perSceneAvgSeconds": {
+        "5": 4.67
+      },
+      "peakRssMb": 161,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:53:40.600Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 111,
+      "browserLoadMs": 733,
+      "totalMs": 5362,
+      "perSceneAvgSeconds": {
+        "7": 5.36
+      },
+      "peakRssMb": 152,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:53:46.653Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 112,
+      "browserLoadMs": 698,
+      "totalMs": 4487,
+      "perSceneAvgSeconds": {
+        "8": 4.48
+      },
+      "peakRssMb": 142,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:53:52.062Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 107,
+      "browserLoadMs": 584,
+      "totalMs": 3984,
+      "perSceneAvgSeconds": {
+        "12": 3.98
+      },
+      "peakRssMb": 127,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:54:13.870Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 109,
+      "browserLoadMs": 625,
+      "totalMs": 4089,
+      "perSceneAvgSeconds": {
+        "1": 4.09
+      },
+      "peakRssMb": 144,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:54:27.497Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 0,
+      "failed": 1,
+      "cacheHits": 0,
+      "buildMs": 107,
+      "browserLoadMs": 746,
+      "totalMs": 7,
+      "perSceneAvgSeconds": {},
+      "peakRssMb": 128,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:54:38.947Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 97,
+      "browserLoadMs": 651,
+      "totalMs": 3914,
+      "perSceneAvgSeconds": {
+        "1": 3.91
+      },
+      "peakRssMb": 130,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:55:02.340Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 94,
+      "browserLoadMs": 698,
+      "totalMs": 3856,
+      "perSceneAvgSeconds": {
+        "1": 3.85
+      },
+      "peakRssMb": 131,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:55:20.390Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 107,
+      "browserLoadMs": 710,
+      "totalMs": 4194,
+      "perSceneAvgSeconds": {
+        "1": 4.18
+      },
+      "peakRssMb": 126,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:55:25.555Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 114,
+      "browserLoadMs": 710,
+      "totalMs": 3639,
+      "perSceneAvgSeconds": {
+        "12": 3.64
+      },
+      "peakRssMb": 124,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:55:45.334Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 98,
+      "browserLoadMs": 678,
+      "totalMs": 4261,
+      "perSceneAvgSeconds": {
+        "1": 4.26
+      },
+      "peakRssMb": 110,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:56:10.097Z",
+      "profile": "preview",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 120,
+      "browserLoadMs": 704,
+      "totalMs": 7091,
+      "perSceneAvgSeconds": {
+        "7": 7.08
+      },
+      "peakRssMb": 155,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:56:56.877Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 112,
+      "browserLoadMs": 690,
+      "totalMs": 6056,
+      "perSceneAvgSeconds": {
+        "1": 6.05
+      },
+      "peakRssMb": 134,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:57:03.076Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 99,
+      "browserLoadMs": 690,
+      "totalMs": 4761,
+      "perSceneAvgSeconds": {
+        "1": 4.76
+      },
+      "peakRssMb": 163,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:57:09.150Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 101,
+      "browserLoadMs": 655,
+      "totalMs": 4539,
+      "perSceneAvgSeconds": {
+        "1": 4.53
+      },
+      "peakRssMb": 149,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-06T21:57:26.197Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 119,
+      "browserLoadMs": 590,
+      "totalMs": 4101,
+      "perSceneAvgSeconds": {
+        "1": 4.09
+      },
+      "peakRssMb": 166,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T05:31:18.754Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 120,
+      "browserLoadMs": 739,
+      "totalMs": 5189,
+      "perSceneAvgSeconds": {
+        "1": 5.19
+      },
+      "peakRssMb": 127,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T05:55:15.906Z",
+      "profile": "preview",
+      "width": 1080,
+      "height": 1920,
+      "requested": 300,
+      "rendered": 300,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 125,
+      "browserLoadMs": 737,
+      "totalMs": 1430540,
+      "perSceneAvgSeconds": {
+        "1": 4.84,
+        "2": 4.56,
+        "3": 4.71,
+        "4": 3.3,
+        "5": 3.36,
+        "6": 4.77,
+        "7": 4.14,
+        "8": 4.45,
+        "9": 5.32,
+        "10": 6.31,
+        "11": 8.07,
+        "12": 3.33
+      },
+      "peakRssMb": 139,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:02:18.457Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 133,
+      "browserLoadMs": 733,
+      "totalMs": 5962,
+      "perSceneAvgSeconds": {
+        "4": 5.96
+      },
+      "peakRssMb": 129,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:02:26.364Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 128,
+      "browserLoadMs": 744,
+      "totalMs": 6209,
+      "perSceneAvgSeconds": {
+        "5": 6.2
+      },
+      "peakRssMb": 162,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:02:32.737Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 123,
+      "browserLoadMs": 744,
+      "totalMs": 4676,
+      "perSceneAvgSeconds": {
+        "8": 4.67
+      },
+      "peakRssMb": 135,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:02:39.293Z",
+      "profile": "draft",
+      "width": 540,
+      "height": 960,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 142,
+      "browserLoadMs": 724,
+      "totalMs": 4920,
+      "perSceneAvgSeconds": {
+        "12": 4.91
+      },
+      "peakRssMb": 160,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:03:04.405Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 149,
+      "browserLoadMs": 839,
+      "totalMs": 5534,
+      "perSceneAvgSeconds": {
+        "1": 5.53
+      },
+      "peakRssMb": 134,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:03:11.099Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 126,
+      "browserLoadMs": 730,
+      "totalMs": 5024,
+      "perSceneAvgSeconds": {
+        "1": 5.02
+      },
+      "peakRssMb": 135,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:03:18.403Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 133,
+      "browserLoadMs": 741,
+      "totalMs": 5612,
+      "perSceneAvgSeconds": {
+        "1": 5.61
+      },
+      "peakRssMb": 173,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:03:40.903Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 124,
+      "browserLoadMs": 727,
+      "totalMs": 10082,
+      "perSceneAvgSeconds": {
+        "1": 10.08
+      },
+      "peakRssMb": 161,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:03:53.018Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 136,
+      "browserLoadMs": 722,
+      "totalMs": 10392,
+      "perSceneAvgSeconds": {
+        "1": 10.39
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:04:04.291Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 128,
+      "browserLoadMs": 757,
+      "totalMs": 9559,
+      "perSceneAvgSeconds": {
+        "1": 9.55
+      },
+      "peakRssMb": 154,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:04:14.643Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 131,
+      "browserLoadMs": 753,
+      "totalMs": 8601,
+      "perSceneAvgSeconds": {
+        "1": 8.59
+      },
+      "peakRssMb": 143,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:04:30.933Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 139,
+      "browserLoadMs": 686,
+      "totalMs": 9733,
+      "perSceneAvgSeconds": {
+        "1": 9.73
+      },
+      "peakRssMb": 137,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:04:42.374Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 132,
+      "browserLoadMs": 718,
+      "totalMs": 9792,
+      "perSceneAvgSeconds": {
+        "1": 9.78
+      },
+      "peakRssMb": 159,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:04:54.200Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 120,
+      "browserLoadMs": 764,
+      "totalMs": 10134,
+      "perSceneAvgSeconds": {
+        "1": 10.13
+      },
+      "peakRssMb": 148,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:05:06.240Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 125,
+      "browserLoadMs": 731,
+      "totalMs": 10353,
+      "perSceneAvgSeconds": {
+        "1": 10.35
+      },
+      "peakRssMb": 120,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:05:18.135Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 139,
+      "browserLoadMs": 771,
+      "totalMs": 10146,
+      "perSceneAvgSeconds": {
+        "1": 10.14
+      },
+      "peakRssMb": 161,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:05:29.892Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 122,
+      "browserLoadMs": 713,
+      "totalMs": 10122,
+      "perSceneAvgSeconds": {
+        "1": 10.11
+      },
+      "peakRssMb": 160,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:06:23.635Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 138,
+      "browserLoadMs": 782,
+      "totalMs": 10401,
+      "perSceneAvgSeconds": {
+        "1": 10.39
+      },
+      "peakRssMb": 131,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:06:35.154Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 146,
+      "browserLoadMs": 728,
+      "totalMs": 9801,
+      "perSceneAvgSeconds": {
+        "1": 9.79
+      },
+      "peakRssMb": 142,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:30:18.751Z",
+      "profile": "preview",
+      "width": 1080,
+      "height": 1920,
+      "requested": 300,
+      "rendered": 300,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 132,
+      "browserLoadMs": 725,
+      "totalMs": 1403813,
+      "perSceneAvgSeconds": {
+        "1": 4.76,
+        "2": 4.67,
+        "3": 4.76,
+        "4": 3.42,
+        "5": 3.44,
+        "6": 4.93,
+        "7": 4.18,
+        "8": 2.65,
+        "9": 5.36,
+        "10": 6.52,
+        "11": 8.09,
+        "12": 3.31
+      },
+      "peakRssMb": 141,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:37:35.301Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 134,
+      "browserLoadMs": 740,
+      "totalMs": 9915,
+      "perSceneAvgSeconds": {
+        "1": 9.91
+      },
+      "peakRssMb": 150,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:37:46.827Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 132,
+      "browserLoadMs": 728,
+      "totalMs": 9888,
+      "perSceneAvgSeconds": {
+        "1": 9.88
+      },
+      "peakRssMb": 160,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:37:58.784Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 130,
+      "browserLoadMs": 730,
+      "totalMs": 10286,
+      "perSceneAvgSeconds": {
+        "1": 10.28
+      },
+      "peakRssMb": 151,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:38:10.533Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 134,
+      "browserLoadMs": 726,
+      "totalMs": 9991,
+      "perSceneAvgSeconds": {
+        "1": 9.98
+      },
+      "peakRssMb": 129,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:38:22.557Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 134,
+      "browserLoadMs": 710,
+      "totalMs": 10367,
+      "perSceneAvgSeconds": {
+        "1": 10.36
+      },
+      "peakRssMb": 161,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:38:34.820Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 152,
+      "browserLoadMs": 710,
+      "totalMs": 10558,
+      "perSceneAvgSeconds": {
+        "1": 10.55
+      },
+      "peakRssMb": 138,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:38:46.792Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 127,
+      "browserLoadMs": 756,
+      "totalMs": 10230,
+      "perSceneAvgSeconds": {
+        "1": 10.22
+      },
+      "peakRssMb": 138,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:38:58.948Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 169,
+      "browserLoadMs": 778,
+      "totalMs": 10369,
+      "perSceneAvgSeconds": {
+        "1": 10.36
+      },
+      "peakRssMb": 158,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:39:10.555Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 132,
+      "browserLoadMs": 760,
+      "totalMs": 9820,
+      "perSceneAvgSeconds": {
+        "1": 9.81
+      },
+      "peakRssMb": 156,
+      "consoleErrors": []
+    },
+    {
+      "at": "2026-12-07T06:39:20.941Z",
+      "profile": "still",
+      "width": 1080,
+      "height": 1920,
+      "requested": 1,
+      "rendered": 1,
+      "failed": 0,
+      "cacheHits": 0,
+      "buildMs": 124,
+      "browserLoadMs": 748,
+      "totalMs": 8695,
+      "perSceneAvgSeconds": {
+        "1": 8.69
+      },
+      "peakRssMb": 158,
+      "consoleErrors": []
+    }
+  ]
+}

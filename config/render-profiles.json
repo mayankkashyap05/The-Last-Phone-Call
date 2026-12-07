@@ -1,0 +1,67 @@
+{
+  "$comment": "THE LAST PHONE CALL — V3 render profiles. Artistic scene definitions never live here; this file only controls sampling, resolution and encoder settings.",
+  "masterFps": 30,
+  "previewFps": 5,
+  "durationSeconds": 60,
+  "masterFrameCount": 1800,
+  "previewFrameCount": 300,
+  "scenes": 12,
+  "sceneSeconds": 5,
+  "profiles": {
+    "still": {
+      "label": "PROFILE 1 — STILL TEST",
+      "width": 1080,
+      "height": 1920,
+      "sampling": "master-frame",
+      "format": "png",
+      "description": "Single production-quality frames at arbitrary master timestamps."
+    },
+    "draft": {
+      "label": "PROFILE 2 — QUICK DRAFT",
+      "width": 540,
+      "height": 960,
+      "fps": 5,
+      "sampling": "preview",
+      "format": "png",
+      "description": "Look-development only. Never used as approval evidence."
+    },
+    "preview": {
+      "label": "PROFILE 3 — QUALITY PREVIEW",
+      "width": 1080,
+      "height": 1920,
+      "fps": 5,
+      "sampling": "preview",
+      "format": "png",
+      "description": "300 temporal samples of the 1800-frame master timeline; full production assets."
+    },
+    "production": {
+      "label": "PROFILE 4 — FINAL PRODUCTION (LOCKED)",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "sampling": "master-frame",
+      "format": "png",
+      "locked": true,
+      "description": "Requires explicit user approval. Renders all 1800 master frames."
+    },
+    "production4k": {
+      "label": "PROFILE 5 — OPTIONAL 4K (LOCKED)",
+      "width": 2160,
+      "height": 3840,
+      "fps": 30,
+      "sampling": "master-frame",
+      "format": "png",
+      "locked": true,
+      "description": "Requires high-end hardware and explicit approval."
+    }
+  },
+  "encoder": {
+    "videoCodec": "libx264",
+    "crf": 17,
+    "preset": "slow",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioBitrate": "192k",
+    "faststart": true
+  }
+}
