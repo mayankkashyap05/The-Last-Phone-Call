@@ -1,0 +1,23 @@
+{
+  "$comment": "Measured execution-environment budget. Values marked measured:* were produced by scripts/detect-hardware.mjs on this machine.",
+  "cpuCores": 2,
+  "cpuModel": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+  "ramGiB": 3.8,
+  "swap": 0,
+  "gpu": "none (/dev/dri absent)",
+  "webgl": "WebGL2 via ANGLE/SwiftShader (CPU rasteriser, Vulkan 'Subzero' backend)",
+  "threads": {
+    "OMP_NUM_THREADS": 2,
+    "OPENBLAS_NUM_THREADS": 2,
+    "MKL_NUM_THREADS": 2,
+    "NUMEXPR_NUM_THREADS": 2,
+    "rendererConcurrency": 1,
+    "ffmpegThreads": 2
+  },
+  "policy": [
+    "One renderer process at a time; no parallel scene rendering.",
+    "FFmpeg limited to 2 threads.",
+    "Python numeric libraries pinned to 2 threads via environment.",
+    "Heavy dependency installation serialised."
+  ]
+}

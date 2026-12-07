@@ -1,0 +1,40 @@
+/* NSS symbol stubs — see build-shims.sh for rationale. */
+#include <stddef.h>
+
+void *CERT_DestroyCertList(void) { return NULL; }
+void *CERT_DestroyCertificate(void) { return NULL; }
+void *CERT_DupCertificate(void) { return NULL; }
+void *CERT_FindCertByDERCert(void) { return NULL; }
+void *CERT_GetCertTrust(void) { return NULL; }
+void *CERT_GetDefaultCertDB(void) { return NULL; }
+void *NSS_InitReadWrite(void) { return NULL; }
+void *NSS_NoDB_Init(void) { return NULL; }
+void *NSS_VersionCheck(void) { return NULL; }
+void *NSS_SetAlgorithmPolicy(void) { return NULL; }
+void *PK11_FindCertInSlot(void) { return NULL; }
+void *PK11_FreeSlot(void) { return NULL; }
+void *PK11_GetInternalKeySlot(void) { return NULL; }
+void *PK11_GetTokenName(void) { return NULL; }
+void *PK11_InitPin(void) { return NULL; }
+void *PK11_IsPresent(void) { return NULL; }
+void *PK11_ListCerts(void) { return NULL; }
+void *PK11_NeedUserInit(void) { return NULL; }
+void *PK11_SetPasswordFunc(void) { return NULL; }
+void *SECITEM_AllocItem(void) { return NULL; }
+void *SECITEM_FreeItem(void) { return NULL; }
+void *PK11_GetModule(void) { return NULL; }
+void *PK11_ReferenceSlot(void) { return NULL; }
+void *SECMOD_DestroyModule(void) { return NULL; }
+void *SECMOD_GetDefaultModuleList(void) { return NULL; }
+void *SECMOD_GetDefaultModuleListLock(void) { return NULL; }
+void *SECMOD_GetReadLock(void) { return NULL; }
+void *SECMOD_ReleaseReadLock(void) { return NULL; }
+void *PK11_HasAttributeSet(void) { return NULL; }
+void *CERT_CreateSubjectCertList(void) { return NULL; }
+void *PK11_HasRootCerts(void) { return NULL; }
+void *SECMOD_LoadUserModule(void) { return NULL; }
+void *CERT_IsUserCert(void) { return NULL; }
+void *PK11_DestroyGenericObjects(void) { return NULL; }
+void *PK11_FindGenericObjects(void) { return NULL; }
+void *PK11_GetNextGenericObject(void) { return NULL; }
+void *PK11_ReadRawAttribute(void) { return NULL; }
